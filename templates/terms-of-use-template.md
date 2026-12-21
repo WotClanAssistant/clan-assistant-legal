@@ -14,7 +14,7 @@ Your copy also needs its own Wargaming application ID. Wargaming’s rules don�
 
 **Who can use it.** Members of [Server name]’s clans, and its officers. You need to be old enough to use Discord where you live.
 
-**What the bot does.** It helps [Server name]’s officers run their clans. It posts roster changes in an officers-only channel, links Discord accounts to in-game names, and shows player stats, tank counts and tank classes to everyone in [Server name]. *(optional)* It also welcomes new members and makes temporary voice channels. Officers choose which of these are on.
+**What the bot does.** It helps [Server name]’s officers run their clans. It posts roster changes in an officers-only channel, links Discord accounts to in-game names, and shows player stats, tank counts and tank classes to everyone in [Server name]. It also runs polls for officers. *(optional)* It also welcomes new members and makes temporary voice channels. Officers choose which of these are on.
 
 **Changes it can make to your roles and nickname** *(optional)*. Officers can set the bot to make these changes to you, in [Server name] only:
 
