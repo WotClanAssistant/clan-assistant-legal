@@ -31,7 +31,7 @@ The bot keeps these records about people, in one database file:
 | Waiting registration | The in-game name you typed, your Discord user ID, and when you asked | `/register`, when Wargaming hasn’t listed your name in the clan yet (it can take up to 24 hours) | Members waiting to be linked |
 | Maneuvers departure *(optional)* | When you left, the clan you left, your in-game name and rank, and your Discord user ID | Leaving a clan while officers have Maneuvers mode on | Linked members who leave during Maneuvers or clan wars |
 | Temporary voice channel *(optional)* | The channel’s ID, the Discord user ID of the member who owns it, and when it was made | Joining the server’s “Join to create” voice channel | Members who have a temporary voice channel |
-| Poll | The question and answers, the poll’s channel and message, when it ends, and the Discord user ID of the officer who posted it | Posting a poll with `/poll` | Officers who post a poll |
+| Poll | The question and answers, the poll’s channel and message, when it ends, whether it’s anonymous, and the Discord user ID of the officer who posted it | Posting a poll with `/poll` | Officers who post a poll |
 | Poll vote | Your Discord user ID, the answers you picked, and when | Voting in a poll that an officer posted with `/poll` | Members who vote in a poll |
 
 It also notes when it last checked each clan and which version of the bot it last ran, which hold nothing about people.
@@ -59,7 +59,7 @@ The bot uses its records only to help run the clans:
 - *(optional)* While officers have Maneuvers mode on, it lets members who leave for an event keep their roles, and after 30 days asks officers whether to remove them.
 - *(optional)* It welcomes new clan members with a post in the clan’s welcome channel, mentioning only the new member.
 - *(optional)* When anyone in the server joins the “Join to create” voice channel, it makes them their own voice channel, lets them rename, limit or lock it with `/voice`, and deletes it once it has been empty for a minute.
-- When an officer posts a poll with `/poll`, it counts the votes and shows the results. As in Discord’s own polls, anyone who can see the poll can see who voted for each answer.
+- When an officer posts a poll with `/poll`, it counts the votes and shows the results. Unless the officer makes the poll anonymous, anyone who can see the poll can see who voted for each answer, as in Discord’s own polls. An anonymous poll shows nobody who voted for what, but the bot still keeps each vote with your Discord user ID, so you can change or remove it.
 
 Officers see this data through officer-only commands and in the alerts channel. Everyone in the server who looks up a player sees their tank counts and classes, but not which Discord account they’re linked to. [Who runs it] can also see the database file on [their computer / the rented server]. Nobody sells, rents or shares it, and it isn’t used for advertising or to build profiles of people.
 
