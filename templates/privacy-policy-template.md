@@ -79,7 +79,7 @@ Everything the bot holds about you is deleted when you leave the server’s clan
 
 *(optional)* The exception is Maneuvers mode, which officers turn on during Maneuvers and clan wars, when members often play for another clan for a while. If you leave while it’s on, your link stays, with a note of when you left, until you come back or, 30 days after you left, an officer chooses to remove or keep your roles. Then the note and the link are deleted.
 
-- **Discord link:** deleted when you leave all of the server’s clans, when you leave the Discord server (even while the bot is off), or when an officer removes it with `/unlink`. Your tank counts and classes are part of your link and are deleted with it, and also if an officer links you to a different player. Running `/tanks` again replaces them.
+- **Discord link:** deleted when you leave all of the server’s clans, when you leave the Discord server (even while the bot is off), or when an officer removes it with `/unlink`. Your tank counts and classes are part of your link and are deleted with it, and also if an officer links you to a different player. You can change them with `/tanks` at any time.
 - **Roster entry:** deleted when you leave all of the server’s clans, or when your clan is removed from the bot’s settings.
 - **Waiting registration:** deleted once you’re linked, after 48 hours if your name hasn’t shown up by then, when you run `/register` again, when you leave the Discord server, or when an officer removes it with `/unlink`.
 - **Maneuvers departure** *(optional)*: deleted when you come back to one of the server’s clans, when an officer chooses to remove or keep your roles, when you leave the Discord server, or when an officer removes your link with `/unlink`.
