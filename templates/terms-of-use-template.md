@@ -14,11 +14,13 @@ Your copy also needs its own Wargaming application ID. Wargaming’s rules don�
 
 **Who can use it.** Members of [Server name]’s clans, and its officers. You need to be old enough to use Discord where you live.
 
-**What the bot does.** It helps [Server name]’s officers run their clans. It posts roster changes in an officers-only channel, links Discord accounts to in-game names, and shows player stats and tank counts to everyone in [Server name]. *(optional)* It also welcomes new members and makes temporary voice channels. Officers choose which of these are on.
+**What the bot does.** It helps [Server name]’s officers run their clans. It posts roster changes in an officers-only channel, links Discord accounts to in-game names, and shows player stats, tank counts and tank classes to everyone in [Server name]. *(optional)* It also welcomes new members and makes temporary voice channels. Officers choose which of these are on.
 
 **Changes it can make to your roles and nickname** *(optional)*. Officers can set the bot to make these changes to you, in [Server name] only:
 
-- When you leave all of the server’s clans, it can take that clan’s roles off you and give you the server’s guest role. Discord’s audit log records each change and why.
+- When you leave one of the server’s clans, it can take that clan’s roles off you, and if you’re in none of the clans after that, give you the server’s guest role.
+- When you link your account, and whenever your clan rank changes, it can give you the role for your rank and take off the roles of your other ranks.
+- Discord’s audit log records each role change and why.
 - When an officer presses its Update nickname button, it sets your nickname in [Server name] to your in-game name.
 - While Maneuvers mode is on, it lets you keep your roles while you play for another clan for a while.
 
