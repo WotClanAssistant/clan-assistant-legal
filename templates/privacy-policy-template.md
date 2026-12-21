@@ -31,6 +31,7 @@ The bot keeps these records about people, in one database file:
 | Waiting registration | The in-game name you typed, your Discord user ID, and when you asked | `/register`, when Wargaming hasn’t listed your name in the clan yet (it can take up to 24 hours) | Members waiting to be linked |
 | Maneuvers departure *(optional)* | When you left, the clan you left, your in-game name and rank, and your Discord user ID | Leaving a clan while officers have Maneuvers mode on | Linked members who leave during Maneuvers or clan wars |
 | Temporary voice channel *(optional)* | The channel’s ID, the Discord user ID of the member who owns it, and when it was made | Joining the server’s “Join to create” voice channel | Members who have a temporary voice channel |
+| Poll | The question and answers, the poll’s channel and message, when it ends, and the Discord user ID of the officer who posted it | Posting a poll with `/poll` | Officers who post a poll |
 | Poll vote | Your Discord user ID, the answers you picked, and when | Voting in a poll that an officer posted with `/poll` | Members who vote in a poll |
 
 It also notes when it last checked each clan and which version of the bot it last ran, which hold nothing about people.
@@ -77,7 +78,7 @@ Wargaming, [Unicum.gg / Tomato.gg] and GitHub run their own services under their
 
 ### How long data is kept, and how to have it removed
 
-Everything the bot holds about you is deleted when you leave the server’s clans, usually within an hour. The bot confirms a departure on two checks in a row before deleting anything. Temporary voice channels and poll votes follow their own rules instead, as listed below.
+Everything the bot holds about you is deleted when you leave the server’s clans, usually within an hour. The bot confirms a departure on two checks in a row before deleting anything. Temporary voice channels, polls and poll votes follow their own rules instead, as listed below.
 
 *(optional)* The exception is Maneuvers mode, which officers turn on during Maneuvers and clan wars, when members often play for another clan for a while. If you leave while it’s on, your link stays, with a note of when you left, until you come back or, 30 days after you left, an officer chooses to remove or keep your roles. Then the note and the link are deleted.
 
@@ -85,7 +86,8 @@ Everything the bot holds about you is deleted when you leave the server’s clan
 - **Roster entry:** deleted when you leave all of the server’s clans, or when your clan is removed from the bot’s settings.
 - **Waiting registration:** deleted once you’re linked, after 48 hours if your name hasn’t shown up by then, when you run `/register` again, when you leave the Discord server, or when an officer removes it with `/unlink`.
 - **Maneuvers departure** *(optional)*: deleted when you come back to one of the server’s clans, when an officer chooses to remove or keep your roles, when you leave the Discord server, or when an officer removes your link with `/unlink`.
-- **Poll vote:** deleted 30 days after the poll ends, or when you leave the Discord server. While the poll is open, you can change your vote or remove it yourself. The poll’s message keeps its final counts, without names.
+- **Poll:** deleted with its votes 30 days after it ends. The poll’s message stays in the channel with its final counts, without the voters’ names.
+- **Poll vote:** deleted 30 days after the poll ends, or when you leave the Discord server. While the poll is open, you can change your vote or remove it yourself.
 - **Temporary voice channel** *(optional)*: deleted when the channel is deleted, a minute after the last person leaves it, or when the bot next starts if it was off. If the owner leaves while others are still in it, one of them becomes the owner.
 
 To have your data removed or corrected, ask any officer. They can remove your link, with your tank counts and classes, or a waiting registration straight away with `/unlink`, fix a link with `/link`, or change your classes with `/setclass`. You can correct your own tank counts and classes by running `/tanks` again. Your roster entry stays while you’re in one of the clans, because it’s public clan information the bot rereads from Wargaming every half hour.
