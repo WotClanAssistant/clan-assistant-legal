@@ -41,6 +41,8 @@ World of Tanks data © Wargaming.net. All rights reserved. The official game sit
 
 **No warranty.** The bot is free and provided as it is. It can be offline, slow or wrong, and it can change or stop at any time. As far as the law allows, [who runs it], [Server name]’s officers and Clan Assistant’s developer aren’t responsible for any loss from using it, such as a missed alert, a wrong link or role change, or incorrect stats.
 
+**Who is responsible for this copy.** [Who runs it] set up this copy of Clan Assistant and runs it, so they are responsible for its setup, for [their computer / the rented server], and for keeping its bot token, keys and data safe. Clan Assistant’s developer doesn’t run, see or control this copy. As far as the law allows, the developer isn’t responsible for any loss or harm that comes from how a copy is set up, kept or secured. This covers, for example, a copy that wasn’t set up the way the setup guide says, a hacked computer, server or bot, harmful links or files that a hacked bot posts, and a Discord, Wargaming or other account that is banned or locked because of it.
+
 **Stopping.** You can stop using the bot whenever you like. To have your data removed, ask an officer to remove your link, or leave the clan or the server. The privacy policy says what’s deleted and when.
 
 **Changes to these terms.** These terms are updated when the bot changes in a way that affects them. The date at the top shows the current version, and bigger changes are announced in [Server name].

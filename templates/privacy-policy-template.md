@@ -98,6 +98,7 @@ To have your data removed or corrected, ask any officer. They can remove your li
 - The bot’s Discord token and service keys are kept in a private settings file that is never shared or published.
 - Officer commands only work for officer roles, and the bot checks the role itself as well.
 - If anyone ever gets into the data without permission, [who runs it] will tell the affected members and Discord.
+- [Who runs it] is responsible for keeping [their computer / the rented server], the bot token, the keys and the data safe. Clan Assistant’s developer doesn’t run this copy and isn’t responsible for its security.
 
 ### Contact, reporting problems, and changes
 
