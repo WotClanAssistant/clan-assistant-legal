@@ -27,14 +27,16 @@ The bot keeps these records about people, in one database file:
 | Record | What’s in it | Where it comes from | Who it’s about |
 | --- | --- | --- | --- |
 | Roster entry | Wargaming account ID, in-game name, clan, clan rank, date joined the clan | Wargaming’s public clan rosters | Every member of the server’s active clans, registered or not |
-| Discord link | Your Discord user ID, the Wargaming account it’s linked to, whether you or an officer linked it (and which officer), and when. If you enter them, also how many Tier X and Tier XI tanks you have and when you entered that, and up to 2 tank classes you play | `/register`, or an officer’s `/link`. Tank counts and classes come from `/tanks`, and classes can also come from an officer’s `/setclass` | Members who are linked |
+| Discord link | Your Discord user ID, the Wargaming account it’s linked to, whether you or an officer linked it, and when. If you enter them, also how many Tier X and Tier XI tanks you have and when you entered that, and up to 2 tank classes you play | `/register`, or an officer’s `/link`. Tank counts and classes come from `/tanks`, and classes can also come from an officer’s `/setclass`, or from your vote in a tank class poll | Members who are linked |
 | Waiting registration | The in-game name you typed, your Discord user ID, and when you asked | `/register`, when Wargaming hasn’t listed your name in the clan yet (it can take up to 24 hours) | Members waiting to be linked |
 | Maneuvers departure *(optional)* | When you left, the clan you left, your in-game name and rank, and your Discord user ID | Leaving a clan while officers have Maneuvers mode on | Linked members who leave during Maneuvers or clan wars |
 | Temporary voice channel *(optional)* | The channel’s ID, the Discord user ID of the member who owns it, and when it was made | Joining the server’s “Join to create” voice channel | Members who have a temporary voice channel |
 | Poll | The question and answers, the poll’s channel and message, when it ends, whether it’s anonymous, and the Discord user ID of the officer who posted it | Posting a poll with `/poll` | Officers who post a poll |
 | Poll vote | Your Discord user ID, the answers you picked, and when | Voting in a poll that an officer posted with `/poll` | Members who vote in a poll |
 
-It also notes when it last checked each clan and which version of the bot it last ran, which hold nothing about people.
+It also notes facts about itself, such as when it last checked each clan and which version of the bot it last ran, which hold nothing about people.
+
+The bot keeps one safety copy of that database file on the same computer, in case the file is lost or damaged. It replaces the copy each time it starts, stops or restarts, and once a day while it runs.
 
 ### What the bot never stores or sends
 
@@ -59,7 +61,7 @@ The bot uses its records only to help run the clans:
 - *(optional)* While officers have Maneuvers mode on, it lets members who leave for an event keep their roles, and after 30 days asks officers whether to remove them.
 - *(optional)* It welcomes new clan members with a post in the clan’s welcome channel, mentioning only the new member.
 - *(optional)* When anyone in the server joins the “Join to create” voice channel, it makes them their own voice channel, lets them rename, limit or lock it with `/voice`, and deletes it once it has been empty for a minute.
-- When an officer posts a poll with `/poll`, it counts the votes and shows the results. Unless the officer makes the poll anonymous, anyone who can see the poll can see who voted for each answer, as in Discord’s own polls. An anonymous poll shows nobody who voted for what, but the bot still keeps each vote with your Discord user ID, so you can change or remove it.
+- When an officer posts a poll with `/poll`, it counts the votes and shows the results. Unless the officer makes the poll anonymous, anyone who can see the poll can see who voted for each answer, as in Discord’s own polls. An anonymous poll shows nobody who voted for what, but the bot still keeps each vote with your Discord user ID, so you can change or remove it. In a tank class poll, your vote also sets the tank classes in your link, if you have one, and the poll says so.
 
 Officers see this data through officer-only commands and in the alerts channel. Everyone in the server who looks up a player sees their tank counts and classes, but not which Discord account they’re linked to. [Who runs it] can also see the database file on [their computer / the rented server]. Nobody sells, rents or shares it, and it isn’t used for advertising or to build profiles of people.
 
@@ -78,11 +80,13 @@ Wargaming, [Unicum.gg / Tomato.gg] and GitHub run their own services under their
 
 ### How long data is kept, and how to have it removed
 
-Everything the bot holds about you is deleted when you leave the server’s clans, usually within an hour. The bot confirms a departure on two checks in a row before deleting anything. Temporary voice channels, polls and poll votes follow their own rules instead, as listed below.
+Everything the bot holds about you is deleted when you leave the server’s clans, usually within an hour. The bot confirms a departure on two checks in a row before deleting anything. Temporary voice channels, polls and poll votes follow their own rules instead, as listed below. The safety copy can still hold deleted data until the bot replaces it, which takes at most a day while the bot runs.
 
 *(optional)* The exception is Maneuvers mode, which officers turn on during Maneuvers and clan wars, when members often play for another clan for a while. If you leave while it’s on, your link stays, with a note of when you left, until you come back or, 30 days after you left, an officer chooses to remove or keep your roles. Then the note and the link are deleted.
 
-- **Discord link:** deleted when you leave all of the server’s clans, when you leave the Discord server (even while the bot is off), or when an officer removes it with `/unlink`. Your tank counts and classes are part of your link and are deleted with it, and also if an officer links you to a different player. You can change them with `/tanks` at any time.
+While a clan’s roster checks are paused, the bot doesn’t see who leaves that clan. What it stores about the clan stays until the checks run again, or until the clan is removed from the bot’s settings.
+
+- **Discord link:** deleted when you leave all of the server’s clans, when you leave the Discord server (even while the bot is off), or when an officer removes it with `/unlink`. Your tank counts and classes are part of your link and are deleted with it, and also if an officer links you to a different player. You can change them with `/tanks` at any time. If you remove your vote in a tank class poll, the classes it set stay in your link until you or an officer change them.
 - **Roster entry:** deleted when you leave all of the server’s clans, or when your clan is removed from the bot’s settings.
 - **Waiting registration:** deleted once you’re linked, after 48 hours if your name hasn’t shown up by then, when you run `/register` again, when you leave the Discord server, or when an officer removes it with `/unlink`.
 - **Maneuvers departure** *(optional)*: deleted when you come back to one of the server’s clans, when an officer chooses to remove or keep your roles, when you leave the Discord server, or when an officer removes your link with `/unlink`.
@@ -94,7 +98,7 @@ To have your data removed or corrected, ask any officer. They can remove your li
 
 ### How the data is protected
 
-- The database file and the bot’s keys are on [their computer / the rented server][, whose drive is encrypted].
+- The database file, its safety copy and the bot’s keys are on [their computer / the rented server][, whose drive is encrypted].
 - The bot’s Discord token and service keys are kept in a private settings file that is never shared or published.
 - Officer commands only work for officer roles, and the bot checks the role itself as well.
 - If anyone ever gets into the data without permission, [who runs it] will tell the affected members and Discord.
