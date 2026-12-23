@@ -14,7 +14,7 @@ Your copy also needs its own Wargaming application ID. Wargaming’s rules don�
 
 **Who can use it.** Members of [Server name]’s clans, and its officers. You need to be old enough to use Discord where you live.
 
-**What the bot does.** It helps [Server name]’s officers run their clans. It posts roster changes in an officers-only channel, links Discord accounts to in-game names, and shows player stats, tank counts and tank classes to everyone in [Server name]. It also runs polls for officers. *(optional)* It also welcomes new members and makes temporary voice channels. Officers choose which of these are on.
+**What the bot does.** It helps [Server name]’s officers run their clans. It posts roster changes in an officers-only channel, links Discord accounts to in-game names, and shows the stats of players and clans, tank counts and tank classes to everyone in [Server name]. It also runs polls for officers. *(optional)* It also welcomes new members and makes temporary voice channels. Officers choose which of these are on.
 
 **Changes it can make to your roles and nickname** *(optional)*. Officers can set the bot to make these changes to you, in [Server name] only:
 
@@ -35,7 +35,7 @@ These changes follow [Server name]’s own rules. If you think one was wrong, as
 
 If someone breaks these terms, officers can remove their link, delete their temporary voice channel, or stop them using the bot.
 
-**Information from other services.** Clan rosters and player details come from the Wargaming.net Public API, and player stats come from [Unicum.gg / Tomato.gg]. The bot shows them as it gets them, so they can be late or wrong. For example, Wargaming can take up to 24 hours to list a new clan member.
+**Information from other services.** Clan rosters and player details come from the Wargaming.net Public API, player stats come from [Unicum.gg / Tomato.gg], and clan stats come from Unicum.gg. The bot shows them as it gets them, so they can be late or wrong. For example, Wargaming can take up to 24 hours to list a new clan member.
 
 World of Tanks data © Wargaming.net. All rights reserved. The official game site is [worldoftanks.com](https://worldoftanks.com), and Wargaming’s player support is at [Wargaming Player Support](https://wargaming.net/support/en/products/wot/).
 
