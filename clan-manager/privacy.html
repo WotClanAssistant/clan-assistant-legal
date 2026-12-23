@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Clan Manager V2 — Privacy Policy</title><style>
+:root { color-scheme: light; --navy:#18324b; --ink:#1f2937; --muted:#586779; --line:#dbe3ea; --paper:#ffffff; --bg:#f3f6f9; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; }
+main { max-width:860px; margin:38px auto; padding:36px 42px; background:var(--paper); border:1px solid var(--line); border-radius:16px; box-shadow:0 8px 28px rgba(24,50,75,.06); }
+h1,h2,h3 { color:var(--navy); line-height:1.25; }
+h1 { font-size:2rem; margin:.1em 0 .25em; }
+h2 { margin:1.6em 0 .45em; font-size:1.25rem; }
+p,li { max-width:78ch; }
+.meta { color:var(--muted); margin:0 0 1.8em; }
+a { color:#155d91; }
+code { font:.9em/1.4 ui-monospace,SFMono-Regular,Consolas,Menlo,monospace; background:#eef2f6; border-radius:4px; padding:1px 5px; }
+.table { overflow-x:auto; margin:1em 0; }
+table { border-collapse:collapse; width:100%; font-size:.95rem; }
+th, td { border:1px solid var(--line); padding:9px 11px; text-align:left; vertical-align:top; }
+th { background:var(--bg); color:var(--navy); }
+footer { border-top:1px solid var(--line); color:var(--muted); margin-top:2.4em; padding-top:1em; font-size:.92rem; }
+@media(max-width:640px) { main { margin:0; border-radius:0; padding:24px 19px; border:0; } h1 { font-size:1.7rem; }
+  table, tbody, tr, td { display:block; width:100%; } tr:first-child { display:none; }
+  tr { border:1px solid var(--line); border-radius:10px; padding:8px 12px; margin:0 0 12px; }
+  td { border:0; padding:4px 0; } td::before { content:attr(data-label); display:block; font-weight:600; color:var(--navy); font-size:.85rem; } }
+.table table { page-break-inside:auto; } tr { break-inside:avoid; }
+@media print { body { background:#fff; font-size:10.5pt; line-height:1.5; } main { margin:0; padding:0; border:0; box-shadow:none; max-width:none; } h2 { break-after:avoid; } p,li { max-width:none; } a { color:inherit; } }
+</style></head>
+<body><main>
+<h1>Clan Manager V2 — Privacy Policy</h1>
+<p class="meta">Effective date: December 23, 2026 · Last updated: December 23, 2026</p>
+
+<p>Clan Manager V2 (called “Clan Manager” or “the bot” here) is a Discord bot that helps World of Tanks clans run their Discord servers. This policy says what the bot keeps about people, why it keeps it, who can see it, and when it is deleted.</p>
+<h2>Who runs the bot</h2>
+<p>Clan Manager is an independent bot. Its developer is one person in the United States, who uses the name WotClanAssistant. The developer runs one copy of the bot for every Discord server that adds it, and is responsible for the data that the bot keeps. You can write to <a href="mailto:wot.clan.assistant@outlook.com">wot.clan.assistant@outlook.com</a>.</p>
+<p>Wargaming, Discord and Unicum.gg did not make this bot, and they do not run or support it.</p>
+<p>The managers of each Discord server decide which clans the bot follows, which features are on, and who counts as an officer. They are responsible for what they do with the information that the bot shows them.</p>
+<p>Clan Assistant is another bot by the same developer. It has <a href="../privacy.html">its own privacy policy</a>.</p>
+<h2>What the bot keeps</h2>
+<p>The bot keeps these records in one database. Each record belongs to one Discord server, and no server can see the records of another server.</p>
+<div class="table"><table>
+<tr>
+<th>Record</th>
+<th>What is in it</th>
+<th>Where it comes from</th>
+<th>Who it is about</th>
+</tr>
+<tr>
+<td data-label="
+
+Record">Roster entry</td>
+<td data-label="What is in it">Wargaming account ID, in-game name, clan, clan rank, and the date the player joined the clan</td>
+<td data-label="Where it comes from">Wargaming’s public clan rosters</td>
+<td data-label="Who it is about">Every member of a clan that the server follows, also players who never used the bot</td>
+</tr>
+<tr>
+<td data-label="
+
+Record">Link</td>
+<td data-label="What is in it">Discord user ID, the Wargaming account that belongs to it, whether the member or an officer made the link, and when. If someone entered them: the number of Tier X and Tier XI tanks, with the date, and up to 2 tank classes</td>
+<td data-label="Where it comes from"><code>/register</code>, or an officer’s <code>/link</code>. Tanks and classes come from <code>/tanks</code>, an officer’s <code>/setclass</code>, or a vote in a tank class poll</td>
+<td data-label="Who it is about">Members who are linked</td>
+</tr>
+<tr>
+<td data-label="
+
+Record">Waiting request</td>
+<td data-label="What is in it">The in-game name that the member typed, their Discord user ID, and when the request starts and ends</td>
+<td data-label="Where it comes from"><code>/register</code>, while Wargaming does not list the name in the clan yet</td>
+<td data-label="Who it is about">Members who wait for their link</td>
+</tr>
+<tr>
+<td data-label="
+
+Record">Maneuvers note</td>
+<td data-label="What is in it">In-game name, clan, clan rank, Discord user ID, and the date the member left</td>
+<td data-label="Where it comes from">A linked member leaves a clan while its officers have Maneuvers mode on</td>
+<td data-label="Who it is about">Those members</td>
+</tr>
+<tr>
+<td data-label="
+
+Record">Voice channel</td>
+<td data-label="What is in it">The channel’s ID, its owner’s Discord user ID, and when it was made</td>
+<td data-label="Where it comes from">Someone joins the server’s “Join to create” voice channel</td>
+<td data-label="Who it is about">People who have a temporary voice channel</td>
+</tr>
+<tr>
+<td data-label="
+
+Record">Poll</td>
+<td data-label="What is in it">The question, the answers, the channel, when it ends, whether it is anonymous, and the Discord user ID of the officer who posted it</td>
+<td data-label="Where it comes from">An officer’s <code>/poll</code></td>
+<td data-label="Who it is about">Officers who post polls</td>
+</tr>
+<tr>
+<td data-label="
+
+Record">Vote</td>
+<td data-label="What is in it">Discord user ID, the answers that the person picked, and when</td>
+<td data-label="Where it comes from">A vote in a poll</td>
+<td data-label="Who it is about">People who vote</td>
+</tr>
+<tr>
+<td data-label="
+
+Record">Lookups</td>
+<td data-label="What is in it">The Discord user ID of the person who looked up a player, and for each player: the Wargaming account ID, in-game name and region, how often, and when last. At most 100 players per person</td>
+<td data-label="Where it comes from"><code>/userstats</code></td>
+<td data-label="Who it is about">People who look up players, and the players they look up</td>
+</tr>
+<tr>
+<td data-label="
+
+Record">Server settings</td>
+<td data-label="What is in it">The server’s ID, the roles, channels and clans that a manager picked, and texts such as the welcome message</td>
+<td data-label="Where it comes from"><code>/setup</code></td>
+<td data-label="Who it is about">Servers, not people</td>
+</tr>
+<tr>
+<td data-label="
+
+Record">Blocked server</td>
+<td data-label="What is in it">The server’s ID and name, and the date of the block</td>
+<td data-label="Where it comes from">The developer, for a server that broke the terms</td>
+<td data-label="Who it is about">Servers, not people</td>
+</tr>
+</table></div>
+<p>The bot also keeps a few facts about itself, such as its version. It keeps one safety copy of the database, in case the database is lost or damaged.</p>
+<p>While it runs, the bot holds in its memory what it needs to work: who has which role, who is in a voice channel now, when someone last looked up stats, and how often each person and server used the bot in the last minute. This is gone when the bot stops.</p>
+<p>The bot shows short lines about its work in its window on the developer’s computer. They hold the names of servers, clans, roles and channels, and never the names or IDs of people. The bot does not save these lines to a file.</p>
+<h2>What the bot never keeps</h2>
+<ul>
+<li><strong>Stats and tank lists.</strong> The bot fetches the stats of players and clans when someone asks, shows them once, and does not keep them. It only counts which players a person looks up, as the table above says.</li>
+<li><strong>Messages.</strong> The bot does not read what people write in a server.</li>
+<li><strong>Direct messages.</strong> The bot never sends them.</li>
+<li><strong>Voice.</strong> The bot never joins a voice channel, so it hears nothing. It does not record who was in which channel.</li>
+<li><strong>Email addresses, passwords and payment data.</strong> The bot never asks for them.</li>
+</ul>
+<h2>What the data is for</h2>
+<p>The bot uses its records only to help a server run its clans:</p>
+<ul>
+<li>It tells officers when a player joins or leaves a clan, moves between the server’s clans, or changes rank or name.</li>
+<li>It shows officers which Discord account belongs to which player.</li>
+<li>It shows a player’s tank counts and tank classes next to their stats.</li>
+<li>It suggests a name in <code>/userstats</code> to someone who looked up that player more than 3 times.</li>
+<li>It takes clan roles off a linked member who leaves, gives the server’s guest role, and keeps rank roles in line with in-game ranks. A server manager turns this on. Discord’s audit log shows each change.</li>
+<li>It changes a nickname to the in-game name when an officer presses a button.</li>
+<li>It lets members keep their roles while they play for another clan during an event.</li>
+<li>It welcomes new members, makes temporary voice channels, and runs polls.</li>
+<li>It protects itself against abuse. The bot ignores someone for 10 minutes to 24 hours who uses it far too often. The developer then gets a note with the name of the server and this person’s Discord user ID. The bot deletes this note after 30 days.</li>
+</ul>
+<p>Nobody sells, rents or trades this data. It is not used for advertising, for profiles of people, or to train AI models.</p>
+<h2>Who can see the data</h2>
+<ul>
+<li><strong>Officers and managers of the server</strong> see its rosters, links, tank counts and classes, through officer commands and in the officer alerts channel.</li>
+<li><strong>Everyone in the server</strong> can look up the stats of any player. The card shows the clan, the tank counts and the tank classes. It never shows which Discord account belongs to the player.</li>
+<li><strong>Everyone who can see a poll</strong> can see who voted for what, as in Discord’s own polls. In an anonymous poll, the bot shows nobody who voted for what. It still keeps the vote with the Discord user ID, so the voter can change it.</li>
+<li><strong>Only you</strong> get suggestions from your own lookups. No command shows them to officers or other people.</li>
+<li><strong>The developer</strong> can open the database on the computer that runs the bot, to keep the bot working and to answer requests.</li>
+</ul>
+<h2>Other services the bot uses</h2>
+<p>The bot sends each service only what a feature needs.</p>
+<div class="table"><table>
+<tr>
+<th>Service</th>
+<th>What it gets from the bot</th>
+<th>When</th>
+</tr>
+<tr>
+<td data-label="
+
+Service">Discord</td>
+<td data-label="What it gets from the bot">The bot’s posts, replies, role changes and channels</td>
+<td data-label="When">While the bot runs</td>
+</tr>
+<tr>
+<td data-label="
+
+Service">Wargaming</td>
+<td data-label="What it gets from the bot">Clan tags, clan IDs, account IDs and in-game names</td>
+<td data-label="When">Every half hour for the rosters, and when someone adds a clan, looks up a player, or opens the clan list</td>
+</tr>
+<tr>
+<td data-label="
+
+Service">Unicum.gg</td>
+<td data-label="What it gets from the bot">A player’s in-game name and region, or a clan’s tag and region</td>
+<td data-label="When">When someone runs <code>/userstats</code> or <code>/clanstats</code></td>
+</tr>
+</table></div>
+<p>Discord, Wargaming and Unicum.gg run their own services under their own terms and privacy policies. None of them gets Discord user IDs from the bot, except Discord itself.</p>
+<p>The bot runs on the developer’s own computer in the United States. No hosting company has the data. If the bot moves to a rented server, this policy names the company and its country before the move.</p>
+<h2>When the data is deleted</h2>
+<p><strong>When a server removes the bot,</strong> the bot deletes everything about that server at once, also from the safety copy. If the bot is off at that moment, it does this when it starts again.</p>
+<p><strong>When you leave a Discord server,</strong> the bot deletes your link, your waiting request, your Maneuvers note, your votes and your lookups in that server. If the bot is off at that moment, it does this when it starts again.</p>
+<div class="table"><table>
+<tr>
+<th>Record</th>
+<th>Deleted</th>
+</tr>
+<tr>
+<td data-label="
+
+Record">Roster entry</td>
+<td data-label="Deleted">When you leave the server’s clans, usually within an hour after Wargaming shows it, or when a manager removes the clan from the bot</td>
+</tr>
+<tr>
+<td data-label="
+
+Record">Link, with tanks and classes</td>
+<td data-label="Deleted">When you leave the server’s clans, or when an officer removes the link</td>
+</tr>
+<tr>
+<td data-label="
+
+Record">Lookups</td>
+<td data-label="Deleted">Each player 90 days after you last looked them up. All of them when your link is deleted, or when an officer removes them</td>
+</tr>
+<tr>
+<td data-label="
+
+Record">Waiting request</td>
+<td data-label="Deleted">When you are linked, when an officer removes it, or after 48 hours</td>
+</tr>
+<tr>
+<td data-label="
+
+Record">Maneuvers note, and the link that stays with it</td>
+<td data-label="Deleted">When you come back, when an officer removes the link, or when officers decide about your roles after 30 days</td>
+</tr>
+<tr>
+<td data-label="
+
+Record">Voice channel</td>
+<td data-label="Deleted">When the channel is deleted: a minute after the last person leaves it</td>
+</tr>
+<tr>
+<td data-label="
+
+Record">Poll and its votes</td>
+<td data-label="Deleted">30 days after the poll ends. You can change or remove your own vote while the poll is open</td>
+</tr>
+<tr>
+<td data-label="
+
+Record">Server settings</td>
+<td data-label="Deleted">When the server removes the bot</td>
+</tr>
+<tr>
+<td data-label="
+
+Record">Blocked server</td>
+<td data-label="Deleted">When the block ends</td>
+</tr>
+<tr>
+<td data-label="
+
+Record">Note about a person who overloads the bot</td>
+<td data-label="Deleted">30 days after the bot posted it</td>
+</tr>
+</table></div>
+<ul>
+<li><strong>The safety copy</strong> can hold deleted data for up to a day longer. The bot replaces the copy each day, at each start and stop, and at once when a server removes the bot.</li>
+<li><strong>While a manager has paused a clan,</strong> the bot does not see who leaves it. What it keeps about that clan stays until the checks run again, or until the manager removes the clan.</li>
+<li><strong>Posts in Discord</strong> stay in the server’s channels until someone deletes them there. The bot can’t delete them after the server removes it.</li>
+</ul>
+<h2>Your choices and rights</h2>
+<ul>
+<li><strong>See or correct your data:</strong> ask an officer of your server. An officer can change or remove your link and your tank classes. You can change your own tank counts and classes with <code>/tanks</code>.</li>
+<li><strong>Delete your data:</strong> ask an officer to remove your link and your lookups, or leave the clan or the Discord server. A roster entry stays while you are in a clan that the server follows, because it is public clan information.</li>
+<li><strong>Write to the developer</strong> at <a href="mailto:wot.clan.assistant@outlook.com">wot.clan.assistant@outlook.com</a> when an officer can’t help, or when you want a copy of your data. The developer answers within 30 days. The developer can ask you to show that the Discord account is yours.</li>
+<li><strong>More rights, where your law gives them:</strong> the law where you live can give you more rights, for example the GDPR in the European Union and the United Kingdom. Examples are the right to limit how your data is used, to object to it, and to complain to your data protection authority. The developer answers these requests too.</li>
+</ul>
+<p>The developer uses the clan rosters, because they are public and a server’s managers asked the bot to help run their clans. The developer uses your link, tanks, tank classes and votes, because you or an officer of your clan entered them for this purpose. The bot uses your lookups only to suggest names to you.</p>
+<h2>How the data is protected</h2>
+<ul>
+<li>The database, its safety copy and the bot’s keys are on one computer. Only the developer can sign in to it.</li>
+<li>The bot asks Discord for the permissions that its features need, and never for Administrator. It never gives anyone a role that can manage a server, its roles or its members.</li>
+<li>If someone gets into the data without permission, the developer tells the affected servers and Discord as soon as possible, and any authority that the law names.</li>
+</ul>
+<h2>Children</h2>
+<p>You have to be old enough to use Discord where you live, and at least 13 years old. The bot is not made for children under 13. If you think that the bot keeps data about a child under 13, write to the developer.</p>
+<h2>Changes to this policy</h2>
+<p>The developer updates this policy before the bot starts to handle data in a different way. The date at the top shows the current version. The bot tells the officers of every server about bigger changes, in the note that it posts after an update.</p>
+<h2>Contact</h2>
+<ul>
+<li><strong>Email:</strong> <a href="mailto:wot.clan.assistant@outlook.com">wot.clan.assistant@outlook.com</a>. Use the email address for questions about your data.</li>
+<li><strong>Discord:</strong> WOT Clan Manager Supportcord, <a href="https://discord.gg/h3bxMrCF4a">discord.gg/h3bxMrCF4a</a>. This is the support server for Clan Manager. You can get help with the setup and the commands there, report a bug, share an idea, and read news about the bot. Other people can read what you write there.</li>
+</ul>
+<p>You can also report a bot to Discord.</p>
+<p>World of Tanks data © Wargaming.net. All rights reserved. Clan Manager © 2026 WotClanAssistant.</p>
+
+<footer><a href="terms.html">Terms of Use</a> · <a href="../index.html">All policies</a></footer>
+</main></body></html>
